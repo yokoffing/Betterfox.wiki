@@ -4,8 +4,8 @@ Ghostery helps you browse smarter by giving you control over ads and tracking te
 
 ## FAQ
 ### Privacy
-* 1.1 I've heard that Ghostery couldn't be trusted...
-* 1.2 Does Ghostery collect and sell my data?
+* 1.1 Does Ghostery collect and sell my data?
+* 1.2 But I've heard that Ghostery couldn't be trusted.
 
 ### Extension Comparisons
 * 2.1 Why would I use Ghostery over uBlock Origin?
