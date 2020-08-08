@@ -2,22 +2,21 @@
 
 Ghostery helps you browse smarter by giving you control over ads and tracking technologies to speed up page loads, eliminate clutter, and protect your data.
 
-## FAQ
-### Privacy
-* [1.1 Does Ghostery collect and sell my data?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#does-ghostery-collect-and-sell-my-data)
-* [1.2 I've heard that Ghostery couldn't be trusted.](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#but-ive-heard-that-ghostery-couldnt-be-trusted)
-
 ### Extension Comparisons
-* [2.1 Why would I use Ghostery over uBlock Origin?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#why-would-i-use-ghostery-over-ublock-origin)
-* [2.2 Limitations of conventional content blockers](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#limitations-of-conventional-content-blockers)
-* [2.3 But Ghostery does not have much customization](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#ghostery-does-not-have-much-customization-or-fine-grained-controls-dynamic-filtering-medium-mode-element-picker-etc)
-* [2.4 Do I still need Privacy Badger?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#do-i-still-need-privacy-badger)
+* [1.1 Why would I use Ghostery over uBlock Origin?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#why-would-i-use-ghostery-over-ublock-origin)
+* [1.2 But Ghostery does not have much customization.](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#ghostery-does-not-have-much-customization-or-fine-grained-controls-dynamic-filtering-medium-mode-element-picker-etc)
+* [1.3 Limitations of conventional blockers.](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#limitations-of-conventional-content-blockers)
+* [1.4 Do I still need Privacy Badger?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#do-i-still-need-privacy-badger)
+
+### Privacy
+* [2.1 Does Ghostery collect and sell my data?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#does-ghostery-collect-and-sell-my-data)
+* [2.2 I've heard that Ghostery couldn't be trusted.](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#but-ive-heard-that-ghostery-couldnt-be-trusted)
 
 ### Human Web
-* 3.1 What is Human Web?
-* 3.2 Is my data truly anonymous?
+* [3.1 What is the Human Web?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#what-is-the-human-web)
+* [3.2 Is my data truly anonymous?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#is-my-data-truly-anonymous)
 * [3.3 Is the Human Web opt-in or opt-out?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#is-the-human-web-opt-in-or-opt-out)
-* [3.4 I'm not comfortable with anonymous data being collected](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#im-not-really-comfortable-with-the-supposedly-anonymous-data-being-collected-from-user)
+* [3.4 I'm not comfortable with anonymous data being collected.](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#im-not-really-comfortable-with-the-supposedly-anonymous-data-being-collected-from-user)
 
 ### Rewards Program
 * [4.1 What is Ghostery Rewards?](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#what-is-ghostery-rewards)
