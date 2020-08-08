@@ -1,20 +1,21 @@
 [![Ghostery](https://www.ghostery.com/wp-content/themes/ghostery/images/ghostery_logo_black.svg)](https://www.ghostery.com)
 ---
 
-_Last updated: 8 August 2020_
+Last updated: 8 August 2020 [download](https://github.com/ghostery/ghostery-extension#downloads)
 
-Ghostery helps you browse smarter by giving you control over ads and tracking technologies to speed up page loads, eliminate clutter, and protect your data:
+Ghostery helps you browse smarter by giving you control over ads and tracking technologies to speed up page loads, eliminate clutter, and protect your data.
 
 * Blocks ads and trackers effectively.
 * Deploys AI and heuristics to catch trackers _not_ on popular blocklists. (And if a tracker isn't blocked, then the request is modified and anonymized to prevent site breakage.)
 * Plus, [data usage is reduced by more than 100x](https://cliqz.com/en/magazine/cliqz-developers-revolutionize-ad-blocker-architecture). Instead of always downloading the complete filter lists after an update, only the entries that have actually changed are updated.
 
-[Download Ghostery](https://github.com/ghostery/ghostery-extension#downloads)
-
-## Presets for blocking:
+## Three presets for blocking
 * ads only
 * ads + trackers
 * ads + trackers + annoyances
+
+## My recommended build
+You can import my recommended Ghostery setup by downloading this file and [importing it](https://postimg.cc/rDzBbd8B) into the Ghostery extension.
 
 ## FAQ
 
