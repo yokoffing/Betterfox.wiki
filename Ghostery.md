@@ -15,7 +15,7 @@ Ghostery helps you browse smarter by giving you control over ads and tracking te
 * ads + trackers + annoyances
 
 ## My recommended build
-You can import my recommended Ghostery setup by downloading this file and [importing it](https://postimg.cc/rDzBbd8B) into the Ghostery extension.
+You can import my recommended Ghostery setup by [downloading this file](https://www.dropbox.com/s/mbgocfbt4xd7dat/Betterfox_defaults.ghost?dl=0) and [importing it](https://postimg.cc/rDzBbd8B) into the Ghostery extension.
 
 ## FAQ
 
