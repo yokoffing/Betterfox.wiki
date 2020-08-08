@@ -12,11 +12,6 @@ Ghostery helps you browse smarter by giving you control over ads and tracking te
 * Enables language-specific filters [automatically](https://github.com/ghostery/ghostery-extension/issues/22#issuecomment-526841301) based on your browsing habits (without any data leaving your browser).
 * Plus, [your data usage is reduced by more than 100x](https://cliqz.com/en/magazine/cliqz-developers-revolutionize-ad-blocker-architecture). Instead of always downloading the complete filter lists after an update, only the entries that have actually changed are updated.
 
-## Three presets for blocking
-* ads only
-* ads + trackers
-* ads + trackers + annoyances
-
 [Import](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#my-recommended-build) the Betterfox recommended setup for Ghostery!
 
 ## FAQ
