@@ -14,8 +14,7 @@ Ghostery helps you browse smarter by giving you control over ads and tracking te
 * ads + trackers
 * ads + trackers + annoyances
 
-## My recommended build
-You can import my recommended Ghostery setup by [downloading this file](https://www.dropbox.com/s/mbgocfbt4xd7dat/Betterfox_defaults.ghost?dl=0) and [importing it](https://postimg.cc/rDzBbd8B) into the Ghostery extension.
+[Import](a) my recommended setup for Ghostery!
 
 ## FAQ
 
@@ -221,6 +220,19 @@ First of all, I think it is healthy to be skeptical about any company or communi
 That being said, Cliqz has a majority share holder: Hubert Burda Media. To start build a truly independent search engine (own search index with no reliance on another's search engine API; like Bing) with privacy built-in, requires initial funding. Cliqz has been working on it for years, as well as on privacy-preserving technologies (e.g. Anti-tracking) and browsers. I do not personally see Burda starting to ask us to do things which would put our users at risk, or go against our values: I would expect most people working at Cliqz to oppose strong resistance to that.
 
 But, even if something like that would happen, we built our technologies from the ground up to be harmless to our users, even if we turned evil. As an example, if you look at the way Human Web and HPN were built (from the blog articles I shared in my previous answer), any data collected is basically useless for any other use case than the one it was initially intended for; this also means that we cannot track back who sent which data . This non-reusability is primordial, as it means that we know just enough to do what we want to do (e.g. improve our search index or run our anti-tracking technology); but it would be impossible to repurpose the same data for anything else. This also implies that we have no way to know which user sent which data, thanks to the very strict checks implemented client-side to prevent record linkage (see Human Web) and our network anonymization layer (see HPN).  [^14]
+
+***
+
+## My recommended build
+You can import my recommended Ghostery setup by [downloading this file](https://www.dropbox.com/s/mbgocfbt4xd7dat/Betterfox_defaults.ghost?dl=0) and [importing it](https://postimg.cc/rDzBbd8B) into the Ghostery extension.
+
+* Ads + trackers + Annoyances blocked
+* (Only four or five exceptions made due to site breakage)
+* Smart Block disabled 
+* “Allow trackers created by site owners” (first-party trackers) disabled
+* Purple Box disabled
+* Human Web and additional analytics disabled by default
+* Ghostery Rewards disabled
 
 [^1]:https://www.reddit.com/r/technology/comments/f98tjg/firefox_turns_encrypted_dns_on_by_default_to/fir7npi/
 [^2]:https://www.reddit.com/r/AskReddit/comments/f298x0/what_chrome_extensions_make_the_internet_100x/fheeoco/
