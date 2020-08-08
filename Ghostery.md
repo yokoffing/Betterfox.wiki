@@ -14,7 +14,7 @@ Ghostery helps you browse smarter by giving you control over ads and tracking te
 * ads + trackers
 * ads + trackers + annoyances
 
-[Import](a) my recommended setup for Ghostery!
+[Import](https://github.com/yokoffing/Better-Fox/wiki/Ghostery#my-recommended-build) the Betterfox recommended setup for Ghostery!
 
 ## FAQ
 
