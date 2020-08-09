@@ -69,7 +69,7 @@ Of course, it depends on how you setup uBlock Origin: The more you block the bet
 
 On top of the part actively protecting privacy like anti-tracking and content blocking, there are other features to clear cookies from tracker domains to keep a "clean slate", etc. (A bit like what [Safari](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/) and [Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Privacy/Redirect_tracking_protection) have implemented). For example, **Ghostery clears cookies from tracking domains that you did not visit as first parties**(!) after an hour or so, hardening the protection further.  [^1]
 
-### Ghostery does not have much customization or fine-grained controls (dynamic filtering, medium mode, element picker etc.).
+### Ghostery does not have much customization or fine-grained controls (dynamic filtering, medium mode, element picker, etc).
 This is an interesting point and I think it is worst pointing out that Ghostery is aiming at providing the best privacy protection out-of-the-box. This also means that there is less of a need for dynamic filtering and medium mode, which are mostly needed because of the limitations of content blocking (e.g. not all requests can be blocked otherwise websites are broken, so there needs to be a way to fine-tune the behavior manually).
 
 On the other hand, in Ghostery we introduced (alongside the traditional content blocker or adblocker), an [anti-tracking feature](https://0x65.dev/blog/2019-12-19/blocking-tracking-without-blocking-trackers.html) which is not based on blocklists, and is able to remove unsafe datapoints (e.g. fingerprints, third-party cookies, unique identifiers, etc.) from requests without having to block them, drastically reducing breakage.
@@ -90,7 +90,9 @@ My point is _not_ that uBlock Origin is doing a bad job; in fact, I think that t
 * It is not necessarily possible to identify what a tracker even is by just looking at requests, without having a way to know if the values sent (e.g. cookies, query params, etc.) are unique to a specific users or shared by many.  [^5]
 
 ### Do I still need Privacy Badger?
-Privacy Badger is, to the best of my knowledge, the only other popular extension which uses some kind of heuristics to block tracking. There are some fundamental differences in how Privacy Badger and Ghostery work, though.
+TL;DR: [Privacy Badger is easily detected](https://adtechmadness.wordpress.com/2020/03/27/detecting-privacy-badgers-canvas-fp-detection/) and additional blocking via [heuristics](https://privacybadger.org/#How-does-Privacy-Badger-work) is redundant or negligible when using Ghostery or uBlock Origin (depending on your configuration).  [^16]
+
+Compared to Ghostery specifically: [Privacy Badger](http://https://privacybadger.org) is the only other popular extension which uses some kind of heuristics to block tracking. There are some fundamental differences in how Privacy Badger and Ghostery work, though.
 
 For example, Privacy Badger will try to learn over time which domains are "tracking" you then block these in the future, based on locally analyzed information. In contrast, Ghostery's anti-tracking is working out-of-the-box and privacy protection is derived from a global knowledge of trackers on the Web.
 
@@ -115,6 +117,8 @@ Ghostery neither collects nor sells data about users or trackers. In fact, we ev
 
 ### But I've heard that Ghostery couldn't be trusted...
 You might be referring to the pre-2017 era where Ghostery belonged to a company named [Evidon](https://www.ghostery.com/faqs/who-is-evidon/) (which had a business model of collecting and selling data to other companies). It was then acquired by Cliqz (which builds a private and independent search engine as well as privacy-focused browsers). Since then the business model has been dropped, code has been [open-sourced](https://github.com/ghostery/ghostery-extension/) and Ghostery is now exploring ways to monetize through [paid products](https://www.ghostery.com/insights/), as well as client-side offers targeting called [rewards](https://www.ghostery.com/faqs/what-is-ghostery-rewards/).  [^2]
+
+***
 
 ## Human Web
 ### What is the Human Web?
@@ -250,7 +254,8 @@ Special thanks to [Rémi](https://github.com/remusao) at Ghostery!
 [^9]: https://www.reddit.com/r/firefox/comments/f87xks/do_tracking_cookies_still_get_blocked_by_ff_if_i/fikjq62/
 [^10]:https://www.reddit.com/r/privacytoolsIO/comments/f1bn8s/i_did_a_test_on_panopticlick_to_see_how_anonymous/fheg1x9/
 [^11]:https://www.ghostery.com/faqs/who-is-cliqz/
-[^12]: missing
-[^13]: missing
+[^12]:about:blank
+[^13]:about:blank
 [^14]:https://www.reddit.com/r/degoogle/comments/eshkp0/microg_android_almost_without_google_our/ffpzv9x/
 [^15]:https://www.reddit.com/r/firefox/comments/fbb9wo//please_rethink_giving_the_extension_ghostery_the/fj3yxxp/
+[^16]:https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1-Extensions#small_orange_diamond-dont-bother
