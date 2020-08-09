@@ -234,6 +234,11 @@ You can import my recommended Ghostery setup by [downloading this file](https://
 * Human Web and additional analytics disabled by default
 * Ghostery Rewards disabled
 
+***
+
+## Credits
+Special thanks to [Rémi](https://github.com/remusao) at Ghostery!
+
 [^1]:https://www.reddit.com/r/technology/comments/f98tjg/firefox_turns_encrypted_dns_on_by_default_to/fir7npi/
 [^2]:https://www.reddit.com/r/AskReddit/comments/f298x0/what_chrome_extensions_make_the_internet_100x/fheeoco/
 [^3]:https://www.reddit.com/r/news/comments/g565bs/disney_to_stop_paying_100000_workers_but_is_still/fo2ossl/
