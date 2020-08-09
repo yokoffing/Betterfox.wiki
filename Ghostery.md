@@ -8,7 +8,7 @@ Ghostery helps you browse smarter by giving you control over ads and tracking te
 ### ❤️ Why Betterfox Loves Ghostery 
 
 * Blocks ads and trackers effectively. Annoyances, too!
-* Deploys AI and heuristics to catch trackers that are **not** on popular blocklists. (And if a tracker isn't blocked, then the request is modified and anonymized to prevent site breakage.)
+* Deploys AI and heuristics to catch trackers **not** on popular blocklists. (And if a tracker isn't blocked, then the request is modified and anonymized to prevent site breakage.)
 * Enables language-specific filters [automatically](https://github.com/ghostery/ghostery-extension/issues/22#issuecomment-526841301) based on your browsing habits (without any data leaving your browser).
 * Plus, [your data usage is reduced by more than 100x](https://cliqz.com/en/magazine/cliqz-developers-revolutionize-ad-blocker-architecture). Instead of always downloading the complete filter lists after an update, only the entries that have actually changed are updated.
 
