@@ -225,13 +225,11 @@ But, even if something like that would happen, we built our technologies from th
 ## Betterfox Recommended Build
 You can import my recommended Ghostery setup by [downloading this file](https://www.dropbox.com/s/mbgocfbt4xd7dat/Betterfox_defaults.ghost?dl=0) and [importing it](https://postimg.cc/rDzBbd8B) into the Ghostery extension.
 
-* Ads + Trackers + Annoyances blocked
-* (Only four or five exceptions made due to site breakage)
-* Smart Block disabled 
-* “Allow trackers created by site owners” (first-party trackers) disabled
-* Purple Box disabled
-* Human Web and additional analytics disabled by default
-* Ghostery Rewards disabled
+* Ads + Trackers + Annoyances blocked (with only a handful of exceptions due to site breakage).
+* Ghostery Rewards disabled.
+* “Allow trackers created by site owners” (first-party trackers) and [Smart Blocking](https://www.ghostery.com/blog/ghostery-news/help-desk-series-smart-blocking/) disabled.
+* Human Web and additional analytics off by default.
+* Purple Box disabled.
 
 ***
 
