@@ -247,8 +247,8 @@ Special thanks to [Rémi](https://github.com/remusao) at Ghostery!
 [^9]: https://www.reddit.com/r/firefox/comments/f87xks/do_tracking_cookies_still_get_blocked_by_ff_if_i/fikjq62/
 [^10]:https://www.reddit.com/r/privacytoolsIO/comments/f1bn8s/i_did_a_test_on_panopticlick_to_see_how_anonymous/fheg1x9/
 [^11]:https://www.ghostery.com/faqs/who-is-cliqz/
-[^12]:about:blank
-[^13]:about:blank
+[^12]:https://about:blank
+[^13]:https://about:blank
 [^14]:https://www.reddit.com/r/degoogle/comments/eshkp0/microg_android_almost_without_google_our/ffpzv9x/
 [^15]:https://www.reddit.com/r/firefox/comments/fbb9wo//please_rethink_giving_the_extension_ghostery_the/fj3yxxp/
 [^16]:https://github.com/ghacksuserjs/ghacks-user.js/wiki/4.1-Extensions#small_orange_diamond-dont-bother
