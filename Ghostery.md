@@ -1,11 +1,11 @@
 [![Ghostery](https://www.ghostery.com/wp-content/themes/ghostery/images/ghostery_logo_black.svg)](https://www.ghostery.com)
 ---
 
-Last updated: 9 August 2020 | [download](https://github.com/ghostery/ghostery-extension#downloads)
+Last updated: 09 January 2021 | [download](https://github.com/ghostery/ghostery-extension#downloads)
 
 Ghostery helps you browse smarter by giving you control over ads and tracking technologies to speed up page loads, eliminate clutter, and protect your data.
 
-### Why Betterfox Loves Ghostery ❤️ 
+### Benefits:
 
 * Blocks ads and trackers effectively. Annoyances, too!
 * Deploys AI to detect and prevent trackers _not_ on popular blocklists. (And if a tracker isn't blocked, then the request is [modified and anonymized](https://0x65.dev/blog/2019-12-19/blocking-tracking-without-blocking-trackers.html) to prevent site breakage.)
