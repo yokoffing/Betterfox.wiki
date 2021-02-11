@@ -161,7 +161,8 @@ Totally fair, not everyone has to be. This is also a tricky matter for us becaus
 
 [3]: https://0x65.dev/blog/2019-12-04/human-web-proxy-network-hpn.html
 
-## Rewards Program
+## ~~Rewards Program~~ (removed as of [8.5.4](https://github.com/ghostery/ghostery-extension/releases/tag/v8.5.4))
+
 ### What is Ghostery Rewards?
 Ghostery Rewards is an optional, private-by-design feature that delivers you high-value offers as you browse and make purchases online. Rewards can be viewed, managed, and turned on or off at any time within the Ghostery extension or Ghostery Tab. It is powered by our sister company, [MyOffrz](https://cliqz.com/en/cliqz-angebote).
 
