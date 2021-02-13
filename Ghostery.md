@@ -48,7 +48,7 @@ You can download and [import](https://github.com/yokoffing/Better-Fox/wiki/Ghost
 
 ## Extension Comparisons
 ### Why use Ghostery over uBlock Origin?
-[uBlock Origin](http://https://ublockorigin.com) is an amazing extension, no question. There are still differences with Ghostery, though, which would make people use one or the other.
+[uBlock Origin](https://ublockorigin.com) is an amazing extension, no question. There are still differences with Ghostery, though, which would make people use one or the other.
 
 Ghostery extension contains multiple features aiming at preventing tracking, blocking ads, etc. There are three main mechanisms for this, layered and complementary:
 
