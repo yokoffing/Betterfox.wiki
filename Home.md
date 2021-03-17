@@ -17,7 +17,7 @@ While we believe these are the very best of the best, this can be subjective dep
 - Add [Legitimate URL Shortener Tool](https://github.com/DandelionSprout/adfilt/blob/master/LegitimateURLShortener.txt) filter list to uBlock Origin
 - ClearURLs | [download](https://addons.mozilla.org/en-US/firefox/addon/clearurls/)
 
-### Annoyances
+### Paywall Removers
 - Bypass Paywalls Clean | [download](https://addons.mozilla.org/en-US/firefox/addon/bypass-paywalls-clean/)
 - Add [Anti-paywall filter](https://github.com/llacb47/miscfilters/blob/master/antipaywall.txt) list to uBlock Origin
 
