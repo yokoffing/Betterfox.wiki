@@ -1,7 +1,7 @@
 [![Ghostery](https://www.ghostery.com/wp-content/themes/ghostery/images/ghostery_logo_black.svg)](https://www.ghostery.com)
 ---
 
-Last updated: 10 February 2021 | [download](https://github.com/ghostery/ghostery-extension#downloads)
+Last updated: 22 March 2021 | [download](https://github.com/ghostery/ghostery-extension#downloads)
 
 Ghostery helps you browse smarter by giving you control over ads and tracking technologies to speed up page loads, eliminate clutter, and protect your data.
 
@@ -100,7 +100,7 @@ Also, a heuristic approach like Privacy Badger is limited by just having local k
 Ghostery does identify potential user-identifiers (i.e. any value which would allow to identify a user uniquely over time) if only one user is sending such data. The assessment is done as a quorum, where only data that a lot of users are sending is considered safe, since it could not be used as a way to link records by a third-party, hence track. To do this only with local information is impossible; and while it can offer a good degree of protection, the collaborative effort implemented as part of Ghostery is much stronger.
 
 [![Screenshot-2020-08-08-at-12-31-10-PM.jpg](https://i.postimg.cc/63gGv9rp/Screenshot-2020-08-08-at-12-31-10-PM.jpg)](https://postimg.cc/Q9gtLZY2)
-<br>https://s3.amazonaws.com/cdncliqz/wp-content/uploads/2016/07/08101643/cliqz_whitepaper_tracking1.pdf
+<br>https://web.archive.org/web/20200501204441/https://s3.amazonaws.com/cdncliqz/wp-content/uploads/2016/07/08101643/cliqz_whitepaper_tracking1.pdf
 
 Also, all messages are anonymized and no record linkage can be done on the server side (i.e. Ghostery has no way to know if two messages come from the same users). We wrote extensively how this is possible in our two blog posts about [Human Web](https://0x65.dev/blog/2019-12-03/human-web-collecting-data-in-a-socially-responsible-manner.html) and our [anonymization network layer](https://0x65.dev/blog/2019-12-04/human-web-proxy-network-hpn.html). Of course, this means that there is no unique identifier attached to messages.
 
