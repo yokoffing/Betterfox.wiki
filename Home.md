@@ -25,8 +25,6 @@ While we believe these are the very best of the best, this can be subjective dep
   - Browse websites without logging in | [add](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/BrowseWebsitesWithoutLoggingIn.txt)
   - Anti-paywall filters | [add](https://raw.githubusercontent.com/llacb47/miscfilters/master/antipaywall.txt)
 
-abp:subscribe?location=https%3A%2F%2Fwww.i-dont-care-about-cookies.eu%2Fabp%2F&title=I%20don%27t%20care%20about%20cookies
-
 ### Password Management
 - Bitwarden | [download](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager)
 
