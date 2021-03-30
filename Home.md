@@ -7,14 +7,32 @@ While we believe these are the very best of the best, this can be subjective dep
 ⚠️ The first option is always the most recommended suggestion.
 
 ### Content Blocking
-- uBlock Origin | [download](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) | [info](https://github.com/yokoffing/Better-Fox/wiki/uBlock-Origin)
 - Ghostery | [download](https://addons.mozilla.org/en-US/firefox/addon/ghostery) | [info](https://github.com/yokoffing/Better-Fox/wiki/Ghostery)
+- uBlock Origin | [download](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) | [info](https://github.com/yokoffing/Better-Fox/wiki/uBlock-Origin)
+
+#### Recommended Filters
+- All the uBlock filters under "Built-in" (default)
+- EasyList (default)
+- EasyPrivacy (default)
+- Annoyances:
+  - AdGuard Annoyances <a href="http://example.com/" target="_blank">Hello, world!</a>
+  - AdGuard Social Media
+  - Fanboy's Annoyance
+  - uBlock filters - Annoyances
+- Custom filters:
+  - [OISD full](https://abp.oisd.nl/)
+  - [Legitimate URL Shortener Tool](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt)
+  - [Browse websites without logging in](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/BrowseWebsitesWithoutLoggingIn.txt)
+  - [Anti-paywall filters](https://raw.githubusercontent.com/llacb47/miscfilters/master/antipaywall.txt)
+
+abp:subscribe?location=https%3A%2F%2Fwww.i-dont-care-about-cookies.eu%2Fabp%2F&title=I%20don%27t%20care%20about%20cookies
 
 ### Password Management
 - Bitwarden | [download](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager)
 
 ### Link Tracking
-- Add [Legitimate URL Shortener Tool](https://github.com/DandelionSprout/adfilt/blob/master/LegitimateURLShortener.txt) filter list to uBlock Origin
+- Add [Legitimate URL Shortener Tool](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt) filter list to uBlock Origin
+- Skip Redirect | [download](https://addons.mozilla.org/en-US/firefox/addon/skip-redirect)
 - ClearURLs | [download](https://addons.mozilla.org/en-US/firefox/addon/clearurls/)
 
 ### Paywall Removers
