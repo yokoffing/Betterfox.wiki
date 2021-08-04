@@ -20,7 +20,7 @@ While we believe these are the very best of the best, this can be subjective dep
   - Fanboy's Annoyance
   - uBlock filters - Annoyances
 - Custom filters:
-  - OISD full | [add](https://abp.oisd.nl/)
+  - OISD full | [add](https://oisd.nl/downloads)
   - Legitimate URL Shortener Tool | [add](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt)
   - Browse websites without logging in | [add](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/BrowseWebsitesWithoutLoggingIn.txt)
   - Anti-paywall filters | [add](https://raw.githubusercontent.com/llacb47/miscfilters/master/antipaywall.txt)
