@@ -3,9 +3,10 @@
 ## Extension Recommendations
 While we believe these are the very best of the best, this can be subjective depending on your needs. We are also not saying you have to use all these extensions.
 
-⚠️ Choose only **one** extension from each category to prevent breakage! <br>
+
 
 ### Content Blocking
+⚠️ Choose only **one** extension to prevent breakage! <br>
 - Ghostery | [download](https://addons.mozilla.org/en-US/firefox/addon/ghostery) | [info](https://github.com/yokoffing/Better-Fox/wiki/Ghostery)
 - uBlock Origin | [download](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) | [info](https://github.com/yokoffing/Better-Fox/wiki/uBlock-Origin)
 
