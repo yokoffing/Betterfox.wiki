@@ -4,7 +4,6 @@
 While we believe these are the very best of the best, this can be subjective depending on your needs. We are also not saying you have to use all these extensions.
 
 ⚠️ Choose only **one** extension from each category to prevent breakage! <br>
-⚠️ The first option is always the most recommended suggestion.
 
 ### Content Blocking
 - Ghostery | [download](https://addons.mozilla.org/en-US/firefox/addon/ghostery) | [info](https://github.com/yokoffing/Better-Fox/wiki/Ghostery)
