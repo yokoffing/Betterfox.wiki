@@ -1,7 +1,7 @@
 [![Ghostery](https://www.ghostery.com/wp-content/themes/ghostery/images/ghostery_logo_black.svg)](https://www.ghostery.com)
 ---
 
-Last updated: 22 March 2021 | [download](https://github.com/ghostery/ghostery-extension#downloads)
+Last updated: 28 June 2022 | [download](https://github.com/ghostery/ghostery-extension#downloads)
 
 Ghostery helps you browse smarter by giving you control over ads and tracking technologies to speed up page loads, eliminate clutter, and protect your data.
 
@@ -214,7 +214,7 @@ But, even if something like that would happen, we built our technologies from th
 ***
 
 ## Betterfox Recommended Build
-You can import my recommended Ghostery setup by [downloading this file](https://www.dropbox.com/s/cldov68l07p5etc/Ghostery-Backup-2-10-2021.ghost?dl=0) and [importing it](https://postimg.cc/rDzBbd8B) into the Ghostery extension.
+You can import my recommended Ghostery setup by [downloading this file](https://www.dropbox.com/s/g9eik0x3wbnpb7z/Ghostery-Backup-6-28-2022.ghost) and [importing it](https://postimg.cc/rDzBbd8B) into the Ghostery extension.
 
 * Ads + Trackers + Annoyances blocked
 * Announcements and Product Promotions disabled
@@ -227,7 +227,7 @@ You can import my recommended Ghostery setup by [downloading this file](https://
 ## Credits
 Special thanks to [Rémi](https://github.com/remusao) for providing the content for this Q&A!
 
-[^1]:https://www.removeddit.com/r/technology/comments/f98tjg/firefox_turns_encrypted_dns_on_by_default_to/fir7npi/
+[^1]:https://www.reveddit.com/r/technology/comments/f98tjg/firefox_turns_encrypted_dns_on_by_default_to/fir7npi/
 [^2]:https://www.removeddit.com/r/AskReddit/comments/f298x0/what_chrome_extensions_make_the_internet_100x/fheeoco/
 [^3]:https://www.removeddit.com/r/news/comments/g565bs/disney_to_stop_paying_100000_workers_but_is_still/fo2ossl/
 [^4]:https://www.removeddit.com/r/firefox/comments/fa4twz/no_tracking_here_no_thank_you/fizyrow/
