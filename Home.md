@@ -1,49 +1,28 @@
 ## Welcome to the Better-Fox wiki!
 
+
+## NextDNS Configuation
+See https://github.com/yokoffing/NextDNS-Config
+
 ## Extension Recommendations
 While we believe these are the very best of the best, this can be subjective depending on your needs. We are also not saying you have to use all these extensions.
 
-
-
 ### Content Blocking
 ⚠️ Choose only **one** extension to prevent breakage! <br>
-- Ghostery | [download](https://addons.mozilla.org/en-US/firefox/addon/ghostery) | [info](https://github.com/yokoffing/Better-Fox/wiki/Ghostery)
-- uBlock Origin | [download](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) | [info](https://github.com/yokoffing/Better-Fox/wiki/uBlock-Origin)
+- Ghostery | [download](https://addons.mozilla.org/en-US/firefox/addon/ghostery) | [more info page](https://github.com/yokoffing/Better-Fox/wiki/Ghostery)
+- uBlock Origin | [download](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) | [more info (WIP)](https://github.com/yokoffing/Better-Fox/wiki/uBlock-Origin)
 
-#### Recommended Filters
-- All the uBlock filters under "Built-in" (default)
-- EasyList (default)
-- EasyPrivacy (default)
-- Annoyances:
-  - AdGuard Annoyances
-  - AdGuard Social Media
-  - Fanboy's Annoyance
-  - uBlock filters - Annoyances
-- **Custom filters:**
-  - Dandelion Sprout's Annoyances List | [add](https://github.com/DandelionSprout/adfilt/blob/master/AnnoyancesList)
-    - includes [Legitimate URL Shortener Tool](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt) and [Browse websites without logging in](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/BrowseWebsitesWithoutLoggingIn.txt), among other useful lists
-  - OISD full | [add](https://oisd.nl/downloads)
-    - full coverage of privacy and security, without a ton of needless breakage
-  - yokoffing's Annoyance List | [add](https://github.com/yokoffing/filterlists/blob/main/AnnoyanceList)
-    - captures nuisances that the major maintainers miss
-  - Essential Privacy | [add](https://github.com/yokoffing/filterlists/blob/main/EssentialPrivacy.txt)
-    - a little more hardening than EasyPrivacy provides
-  - Anti-paywall filters | [add](https://raw.githubusercontent.com/llacb47/miscfilters/master/antipaywall.txt)
+#### Recommended Filters for uBlock Origin
+See https://github.com/yokoffing/filterlists
 
 ### Password Management
 - Bitwarden | [download](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager)
 
 ### Link Tracking
-- Add [Legitimate URL Shortener Tool](https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt) filter list to uBlock Origin
 - Skip Redirect | [download](https://addons.mozilla.org/en-US/firefox/addon/skip-redirect)
-- ClearURLs | [download](https://addons.mozilla.org/en-US/firefox/addon/clearurls/)
 
 ### Paywall Removers
 - Bypass Paywalls Clean | [download](https://addons.mozilla.org/en-US/firefox/addon/bypass-paywalls-clean/)
-- Add [Anti-paywall filter](https://github.com/llacb47/miscfilters/blob/master/antipaywall.txt) list to uBlock Origin
-
-
-***
 
 ### Here's what you don't need:
 - Decentraleyes, LocalCDN
