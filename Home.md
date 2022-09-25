@@ -1,4 +1,4 @@
-## Welcome to the Better-Fox wiki!
+## Welcome to the BetterFox wiki!
 
 
 ## NextDNS Configuation
@@ -34,3 +34,4 @@ See https://github.com/yokoffing/filterlists
 - Disconnect
   - Firefox's [ETP](https://github.com/yokoffing/Better-Fox/blob/fc3cede433f643a1c83527a91ee62f91268bed34/SecureFox.js#L53-L56) uses the Disconnect lists. We enforce these.
   - List of trackers is limited.
+- For a more thorough list, see https://github.com/arkenfox/user.js/wiki/4.1-Extensions#-dont-bother.
