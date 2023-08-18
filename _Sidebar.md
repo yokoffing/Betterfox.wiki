@@ -1,4 +1,3 @@
 # Contents
-
-01) Home
-02) uBlock Origin
+## 01) Home
+## 02) uBlock Origin
