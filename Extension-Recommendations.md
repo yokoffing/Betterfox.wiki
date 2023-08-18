@@ -1,6 +1,6 @@
 While we believe these are the very best of the best, this can be subjective depending on your needs. We are also not saying you have to use all these extensions.
 
-### Content Blocking
+### Content Blocking (Ad Blocking)
 ⚠️ Choose only **one** extension to prevent breakage! <br>
 - Ghostery | [download](https://addons.mozilla.org/en-US/firefox/addon/ghostery) | [more info page](https://github.com/yokoffing/Better-Fox/wiki/Ghostery)
 - uBlock Origin | [download](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) | [more info (WIP)](https://github.com/yokoffing/Better-Fox/wiki/uBlock-Origin)
