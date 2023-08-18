@@ -1,3 +1,3 @@
 # Contents
-## 01) Home
-## 02) uBlock Origin
+## Home
+## [Extension Recommendations](https://github.com/yokoffing/Betterfox/wiki/Extension-Recommendations)
