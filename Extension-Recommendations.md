@@ -1,4 +1,3 @@
-## Extension Recommendations
 While we believe these are the very best of the best, this can be subjective depending on your needs. We are also not saying you have to use all these extensions.
 
 ### Content Blocking
