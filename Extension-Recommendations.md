@@ -6,9 +6,6 @@ While we believe these are the very best of the best, this can be subjective dep
 - Ghostery | [download](https://addons.mozilla.org/en-US/firefox/addon/ghostery) | [more info page](https://github.com/yokoffing/Better-Fox/wiki/Ghostery)
 - uBlock Origin | [download](https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/) | [more info (WIP)](https://github.com/yokoffing/Better-Fox/wiki/uBlock-Origin)
 
-#### Recommended Filters for uBlock Origin
-See https://github.com/yokoffing/filterlists
-
 ### Password Management
 - Bitwarden | [download](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager)
 
