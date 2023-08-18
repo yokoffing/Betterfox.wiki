@@ -1,3 +1,5 @@
+### Optional Hardening
+
 1) Change your **default search engine**.
    * Alternatively, select a different search engine just for [Private Browsing](https://support.mozilla.org/en-US/kb/private-browsing-use-firefox-without-history) windows.
       1) Go to *Settings → Search → Default Search Engine*
