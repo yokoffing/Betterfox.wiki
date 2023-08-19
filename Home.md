@@ -11,3 +11,4 @@
 [4 Extensions](https://github.com/yokoffing/Betterfox/wiki/Extension-Recommendations)
 * uBlock Origin is a must, add some filters
 
+[5 Resources](https://github.com/yokoffing/Betterfox/wiki/Resources)
