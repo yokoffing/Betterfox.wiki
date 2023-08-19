@@ -8,6 +8,6 @@
 [3 Advanced Users](https://github.com/yokoffing/Betterfox/wiki/Advanced-Users)
 * Description
 
-[4 Extension Recommendations](https://github.com/yokoffing/Betterfox/wiki/Extension-Recommendations)
-* Description
+[4 Extensions](https://github.com/yokoffing/Betterfox/wiki/Extension-Recommendations)
+* uBlock Origin is a must, add some filters
 
