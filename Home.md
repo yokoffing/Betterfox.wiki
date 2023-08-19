@@ -5,7 +5,7 @@
 [2 Optional Hardening](https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening)
 * you have a few options
 
-[3 Advanced Users](https://github.com/yokoffing/Betterfox/wiki/Advanced-Users)
+[3 Advanced Users](https://github.com/yokoffing/Betterfox/wiki/Advanced-Configuration)
 * git download, system-wide user.js, policies
 
 [4 Extensions](https://github.com/yokoffing/Betterfox/wiki/Extension-Recommendations)
