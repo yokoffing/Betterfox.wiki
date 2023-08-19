@@ -1,0 +1,1 @@
+See [Common Overrides sticky](https://github.com/yokoffing/Betterfox/issues/87).
