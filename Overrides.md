@@ -101,6 +101,10 @@ user_pref("permissions.default.desktop-notification", 0);
 
 ## Possible error codes
 
+Only use these if absolutely needed.
+
+***
+
 ### SSL negotiation
 Override if you experience error `SSL_ERROR_UNSAFE_NEGOTIATION` from a **trusted** site.
 ```
