@@ -1,7 +1,13 @@
-## Welcome to the BetterFox wiki!
+## Contents
+[1 Overrides](https://github.com/yokoffing/Betterfox/wiki/Overrides)
+* Description
 
-WIP
+[2 Optional Hardening](https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening)
+* Description
 
-## NextDNS Configuration
-See https://github.com/yokoffing/NextDNS-Config
+[3 Advanced Users](https://github.com/yokoffing/Betterfox/wiki/Advanced-Users)
+* Description
+
+[4 Extension Recommendations](https://github.com/yokoffing/Betterfox/wiki/Extension-Recommendations)
+* Description
 
