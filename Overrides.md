@@ -1,4 +1,4 @@
-# Instructions
+## Instructions
 To re-enable certain functions, copy+paste the appropriate prefs to the `MY OVERRIDES` section of your `user.js`.
 
 ![Screenshot 2022-10-17 193626](https://user-images.githubusercontent.com/11689349/196305458-ffb9e811-f8d3-4311-802b-a7bfc2c7d411.png)
