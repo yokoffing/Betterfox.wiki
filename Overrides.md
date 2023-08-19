@@ -1,18 +1,16 @@
 ## Instructions
 
-To re-enable certain functions, copy+paste the appropriate prefs to the `MY OVERRIDES` section of your `user.js`.
-
-![Screenshot 2022-10-17 193626](https://user-images.githubusercontent.com/11689349/196305458-ffb9e811-f8d3-4311-802b-a7bfc2c7d411.png)
-
 A `user.js` applies prefs in the order they are written.
 
 So, if a pref is listed a second time, then the second value (yours) would override the first (Betterfox's).
 
+![Screenshot 2022-10-17 193626](https://user-images.githubusercontent.com/11689349/196305458-ffb9e811-f8d3-4311-802b-a7bfc2c7d411.png)
+
+To enable certain functions, `copy+paste` the appropriate prefs to the `MY OVERRIDES` section of your `user.js`.
+
 ***
 
 ## Options
-
-***
 
 ### Accessibility Service
 Firefox **Accessibility Service** is disabled to improve resource utilization and security.
