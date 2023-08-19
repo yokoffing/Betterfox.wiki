@@ -1,5 +1,5 @@
 ## Contents
-[1 Overrides](https://github.com/yokoffing/Betterfox/wiki/Overrides)
+[1 Common Overrides](https://github.com/yokoffing/Betterfox/wiki/Overrides)
 * Description
 
 [2 Optional Hardening](https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening)
