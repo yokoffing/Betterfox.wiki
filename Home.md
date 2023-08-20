@@ -1,7 +1,7 @@
 ## Contents
 
 1) OVERRIDES
-   1) [Common Overrides](https://github.com/yokoffing/Betterfox/wiki/Overrides)
+   1) [Common Overrides](https://github.com/yokoffing/Betterfox/wiki/Common-Overrides)
       * restore some Firefox defaults; less than 10 items cover 99% of issues
    2) [Optional Hardening](https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening)
       * may cause site breakage at the expensive of further hardening
