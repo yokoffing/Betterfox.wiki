@@ -9,6 +9,7 @@ We already:
 // PREF: enable HTTPS-Only Mode
 // Strict HTTPS site navigation in Normal and Private Browsing.
 user_pref("dom.security.https_only_mode", true);
+user_pref("dom.security.https_only_mode_error_page_user_suggestions", true);
 ```
 
 ***
