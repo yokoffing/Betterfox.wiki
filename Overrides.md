@@ -116,7 +116,9 @@ user_pref("security.ssl.require_safe_negotiation", false);
 ***
 
 ### Public Key Pinning (PKP)
-We enforce [strict pinning](https://github.com/yokoffing/Betterfox/blob/94c4a77f0ca1c868c4b2f02360dbdbefb7789bd5/Securefox.js#L241-L247). Override if you have issues with antivirus showing `MOZILLA_PKIX_ERROR_KEY_PINNING_FAILURE`.
+We enforce [strict pinning](https://github.com/yokoffing/Betterfox/blob/94c4a77f0ca1c868c4b2f02360dbdbefb7789bd5/Securefox.js#L241-L247).
+
+Override if you use antivirus software and Firefox shows `MOZILLA_PKIX_ERROR_KEY_PINNING_FAILURE`.
 ```
 // PREF: relax certificate pinning (PKP)
 // [ERROR] MOZILLA_PKIX_ERROR_KEY_PINNING_FAILURE
