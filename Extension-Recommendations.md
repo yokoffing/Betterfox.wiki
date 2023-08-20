@@ -12,7 +12,7 @@ While we believe these are the very best of the best, this can be subjective dep
 - Skip Redirect | [download](https://addons.mozilla.org/en-US/firefox/addon/skip-redirect)
 
 ### Paywall Removers
-- Bypass Paywalls Clean | [download](https://addons.mozilla.org/en-US/firefox/addon/bypass-paywalls-clean/)
+- Bypass Paywalls Clean | [download](https://gitlab.com/magnolia1234/bypass-paywalls-firefox-clean#installation)
 
 ### Here's what you don't need:
 - Decentraleyes, LocalCDN
