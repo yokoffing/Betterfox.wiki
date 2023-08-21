@@ -2,9 +2,9 @@
 
 Different download methods are available:
 
- * Clone using git: `git clone https://github.com/pyllyukko/user.js`
- * Download and extract the [ZIP file](https://github.com/pyllyukko/user.js/archive/master.zip) containing the latest version.
- * Download the latest `user.js` [directly](https://raw.githubusercontent.com/pyllyukko/user.js/master/user.js)
+ * Clone using git: `git clone https://github.com/yokoffing/Betterfox`
+ * Download and extract the [ZIP file](https://github.com/yokoffing/Betterfox/archive/main.zip) containing the latest version.
+ * Download the latest `user.js` [directly](https://raw.githubusercontent.com/yokoffing/Betterfox/main/user.js)
 
 ## Installation
 
