@@ -1,5 +1,12 @@
-## Overrides
-See [Common Overrides](https://github.com/yokoffing/Betterfox/wiki/Overrides) for instructions.
+## Instructions
+
+See [Common Overrides](https://github.com/yokoffing/Betterfox/wiki/Common-Overrides).
+
+***
+
+## Options
+
+***
 
 ### HTTPS-Only Mode
 We already:
