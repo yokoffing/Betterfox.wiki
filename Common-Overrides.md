@@ -104,7 +104,7 @@ user_pref("permissions.default.desktop-notification", 0);
 
 ## Possible error codes
 
-Only use these if absolutely needed. They should be uncommon in mainstream use.
+Only use the overrides if absolutely needed. They should be uncommon in mainstream use.
 
 ***
 
