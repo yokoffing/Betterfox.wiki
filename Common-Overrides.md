@@ -31,7 +31,7 @@ user_pref("accessibility.force_disabled", 0);
 ***
 
 ### Firefox Sync & View
-**Firefox Sync** and **Firefox View** are disabled to minimize connections.
+**Firefox [Sync](https://support.mozilla.org/en-US/kb/how-do-i-set-sync-my-computer)** and **Firefox [View](https://support.mozilla.org/en-US/kb/how-set-tab-pickup-firefox-view)** are disabled to minimize connections.
 
 ```
 // PREF: restore Firefox Sync
