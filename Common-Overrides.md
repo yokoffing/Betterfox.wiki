@@ -1,6 +1,13 @@
 ## Instructions
 
-**Open the file in a text editor such as Notepad, make your changes, save them, and then close the file.**
+1) Open the file in a text editor such as Notepad.
+2) Make any changes from the options below and save them.
+3) Close the file.
+4) Return to [Getting Started](https://github.com/yokoffing/Betterfox#getting-started).
+
+***
+
+## Options
 
 A `user.js` applies prefs in the order they are written.
 
@@ -9,10 +16,6 @@ So, if a pref is listed a second time, then the second value (yours) would overr
 ![my overrides section2](https://github.com/yokoffing/Betterfox/assets/11689349/62cdf231-3541-41df-81c6-26631d785a38)
 
 To enable certain functions, `copy+paste` the appropriate prefs to the `MY OVERRIDES` section of your `user.js`.
-
-***
-
-## Options
 
 ***
 
