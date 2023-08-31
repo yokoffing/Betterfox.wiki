@@ -39,7 +39,7 @@ user_pref("identity.fxaccounts.enabled", true);
 
 // PREF: restore Firefox View
 user_pref("browser.tabs.firefox-view", true);
-user_pref("browser.tabs.firefox-view-next", false); // [FF119+]
+user_pref("browser.tabs.firefox-view-next", true); // [FF119+]
 ```
 
 ***
