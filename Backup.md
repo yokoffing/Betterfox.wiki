@@ -1,3 +1,5 @@
+## Make a Backup Profile
+
 The easiest, and most complete, way to backup is to copy your entire profile directory when Firefox is closed.
 
 Only backing up `prefs.js` file is not enough and is not recommended by this wiki.<sup>*</sup>
