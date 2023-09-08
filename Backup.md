@@ -2,8 +2,6 @@
 
 The easiest, and most complete, way to backup is to copy your entire profile directory when Firefox is closed.
 
-:warning: Do not back up `prefs.js` by itself, as it is a runtime file that does not fully cover everything a `user.js` alters.
-
 ## Instructions
 ### Open the profile folder
 1. To find your profile directory in Firefox, go to `about:support`.
@@ -21,5 +19,7 @@ The easiest, and most complete, way to backup is to copy your entire profile dir
 8. Close the window. You now have a backup profile! :smile:
 
 Be aware that this is your entire profile. So switching back to your old profile will not keep any new cookies, saved passwords, bookmarks, extension changes, etc.
+
+:warning: Do not back up `prefs.js` by itself, as it is a runtime file that does not fully cover everything a `user.js` alters.
 
 :stop_sign: Always make a backup!
