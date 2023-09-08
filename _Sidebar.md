@@ -1,5 +1,5 @@
 ## Contents
-### [Home](https://github.com/yokoffing/Betterfox/wiki)
+### [Wiki home](https://github.com/yokoffing/Betterfox/wiki)
 ### [1 Make a backup](https://github.com/yokoffing/Betterfox/wiki/Backup)
 ### [2 Common Overrides](https://github.com/yokoffing/Betterfox/wiki/Common-Overrides)
 ### [3 Optional Hardening](https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening)
