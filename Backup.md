@@ -2,7 +2,7 @@
 
 The easiest, and most complete, way to backup is to copy your entire profile directory when Firefox is closed.
 
-:warning: Do not just back up `prefs.js`. This is because `prefs.js` is a runtime file that includes more than just your pref changes, and backing up `prefs.js` does not cover all the things a `user.js` can alter.
+:warning: Do not back up `prefs.js` by itself, as it is a runtime file that does not fully cover everything a `user.js` alters.
 
 ## Instructions
 ### Open the profile folder
