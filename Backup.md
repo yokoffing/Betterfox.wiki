@@ -1,4 +1,4 @@
-## Make a Backup Profile
+## Make a backup profile
 
 The easiest, and most complete, way to backup is to copy your entire profile directory when Firefox is closed.
 
