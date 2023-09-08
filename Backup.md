@@ -1,9 +1,9 @@
 ## Make a backup profile
 Changes caused by a `user.js` file will alter your Firefox profile.
 
-The easiest, and most complete, way to backup is to copy your entire profile directory.
+In case you want to revert back for any reason, you should way create a copy of your entire profile directory.
 
-:warning: Deleting this file will NOT revert any changes. (In other words, just because all of the changes were stored in a `user.js` file doesn't mean your profile will revert back if you delete it.)
+:warning: Deleting the `user.js` will NOT revert any changes. (Just because all of the changes were stored in a `user.js` file doesn't mean your profile will revert back.)
 
 
 ***
