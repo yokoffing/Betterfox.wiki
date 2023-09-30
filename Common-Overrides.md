@@ -103,9 +103,9 @@ user_pref("permissions.default.desktop-notification", 0);
 [Public Key Pinning](https://wiki.mozilla.org/SecurityEngineering/Public_Key_Pinning) (PKP) is a tool that boosts the safety of [SSL certificates](https://www.cloudflare.com/learning/ssl/what-is-an-ssl-certificate/) by linking a website to its unique security key. This process ensures that the website you're visiting is real and not fake. PKP stops any attempts to trick your computer into connecting with a fraudulent website.
 
 ```
-// PREF: relax certificate pinning for antivirus software
+// PREF: relax certificate pinning
 // [ERROR] MOZILLA_PKIX_ERROR_KEY_PINNING_FAILURE
-user_pref("security.cert_pinning.enforcement_level", 1);
+user_pref("security.cert_pinning.enforcement_level", 0);
 ```
 
 ***
