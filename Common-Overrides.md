@@ -34,7 +34,7 @@ user_pref("browser.tabs.firefox-view-next", true); // [FF119+]
 ***
 
 ### Password, credit card, and address management
-The built-in **password manager** is disabled for security.
+The built-in password manager is disabled for security.
 
 We recommend using [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/) or [1Password](https://addons.mozilla.org/en-US/firefox/addon/1password-x-password-manager) to manage your credentials on multiple devices.
 ```javascript
