@@ -3,6 +3,7 @@
 1) Open the `user.js` in a text editor such as Notepad.
 2) Add prefs from the options below to **MY OVERRIDES**.
 3) Save and close the file.
+4) Return to [Getting Started](https://github.com/yokoffing/Betterfox#getting-started).
 
 ***
 
