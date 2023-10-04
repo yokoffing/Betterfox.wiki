@@ -32,7 +32,7 @@ user_pref("browser.firefox-view.feature-tour", "{\"screen\":\"\",\"complete\":tr
 
 :warning: Sometimes antivirus software — or some other [source](https://github.com/yokoffing/Betterfox/issues/232#issuecomment-1732346856) — won't let you open websites ([example](https://www.reddit.com/r/firefox/comments/16mlv15/kaspersky_cant_scan_encrypted_connections_with/)).
 
-:bulb: Try browsing with this pref enabled. Unless you experience drawbacks, we recommend you keep this override.
+:bulb: Try browsing with this pref enabled. Unless you experience drawbacks, we recommend you add this override.
 
 ```javascript
 // PREF: enforce certificate pinning
