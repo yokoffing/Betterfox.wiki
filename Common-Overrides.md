@@ -130,7 +130,7 @@ user_pref("browser.download.alwaysOpenPanel", false);
 // PREF: choose download location
 // [SETTING] To set your default "downloads": General>Downloads>Save files to...
 // 0=desktop, 1=downloads (default), 2=last used
-//user_pref("browser.download.folderList", 1);
+user_pref("browser.download.folderList", 1);
 ```
 
 ### Public Key Pinning
