@@ -153,8 +153,9 @@ user_pref("browser.sessionstore.privacy_level", 2);
 
 :warning: If you have session restore enable (_Settings → General → Startup → Open previous windows and tabs_), then you will need to use **Option 1** for session restore to work.
 
+#### Allow exceptions
 You can allow exceptions if you want to stay logged in to some sites:
-* Go to `☰` *→ Settings → Privacy & Security → Cookies and Site Data → Manage Exceptions*
+* `☰` *→ Settings → Privacy & Security → Cookies and Site Data → Manage Exceptions*
 
 ***
 
