@@ -137,7 +137,9 @@ user_pref("browser.download.folderList", 1);
 
 ### Containers
 
-Enable containers if you want to login to the same site under different accounts. You may also want to install [Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) for extra functionality.
+Enable containers if you want to login to the same site under different accounts. For example, keeping work and personal browsing separate.
+
+You may also want to install [Multi-Account Containers](https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/) for extra functionality.
 
 :bulb: Because of improvements to Firefox, there's no longer a privacy advantage in using containers; but if you still find it useful, feel free to enable them.
 
