@@ -39,7 +39,7 @@ Disable saving passwords, credit cards, and addresses if you use a password mana
 user_pref("signon.rememberSignons", false);
 ```
 
-#### Address & credit card
+#### Addresses & credit cards
 * `☰` *→ Settings → Privacy & Security → Forms and Autofill*
 ```javascript
 // PREF: disable address and credit card manager
@@ -55,6 +55,16 @@ This matches the default behavior of [Strict](https://support.mozilla.org/en-US/
 // PREF: do not allow embedded tweets, Instagram, Reddit, and Tiktok posts
 user_pref("urlclassifier.trackingSkipURLs", "");
 user_pref("urlclassifier.features.socialtracking.skipURLs", "");
+```
+
+***
+
+### Top Sites in URL bar
+Do not show top sites when you click on the address bar.
+* `☰` *→ Settings → Privacy & Security → Address Bar → Shortcuts*
+```javascript
+// PREF: restore top sites dropdown suggestions with empty query
+user_pref("browser.urlbar.suggest.topsites", false); // Shortcuts (Top Sites)
 ```
 
 ***
