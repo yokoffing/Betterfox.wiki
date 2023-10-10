@@ -129,7 +129,6 @@ Change your default search engine to DuckDuckGo, or [add](https://github.com/yok
 ```javascript
 // PREF: always download files to the same location
 // [DIALOGUE] "Ask whether to open or save files"
-// true=direct download (default)
 // false=the user is asked where to save
 user_pref("browser.download.useDownloadDir", true);
 ```
@@ -171,6 +170,11 @@ user_pref("privacy.userContext.enabled", true);
 // [SETTING] General>Tabs>Enable Container Tabs>Settings>Select a container for each new tab
 user_pref("privacy.userContext.newTabContainerOnLeftClick.enabled", true);
 ```
+
+***
+
+### Better Scrolling
+Firefox's default scrolling needs improvement. [Smoothfox](https://github.com/yokoffing/Betterfox/blob/main/Smoothfox.js) lets you customize scrolling to your liking.
 
 ***
 
