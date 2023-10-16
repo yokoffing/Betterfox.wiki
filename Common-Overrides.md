@@ -75,8 +75,8 @@ user_pref("permissions.default.desktop-notification", 0);
 
 ***
 
-### New tab shortcuts
-#### Firefox Home
+### Top Sites
+#### New tab shortcuts
 Top sites (pinned site shortcuts) are removed for a clean new tab page.
 * `☰` *→ Settings → Home → Firefox Home Content*
 
@@ -87,6 +87,14 @@ user_pref("browser.newtabpage.activity-stream.showSponsoredTopSites", false); //
 user_pref("browser.newtabpage.activity-stream.feeds.section.topstories", false); // Recommended by Pocket
 user_pref("browser.newtabpage.activity-stream.showSponsored", false); // Sponsored Stories
 user_pref("browser.newtabpage.activity-stream.default.sites", ""); // clear default topsites
+```
+
+#### URL bar
+Show top sites when you click on the address bar.
+* `☰` *→ Settings → Privacy & Security → Address Bar → Shortcuts*
+```javascript
+// PREF: restore top sites dropdown suggestions with empty query
+user_pref("browser.urlbar.suggest.topsites", false);
 ```
 
 ***
