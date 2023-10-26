@@ -25,6 +25,8 @@ user_pref("browser.tabs.firefox-view-next", false); // [FF119+]
 user_pref("browser.firefox-view.feature-tour", "{\"screen\":\"\",\"complete\":true}");
 ```
 
+If the above doesn't work after restarting, then read [here](https://support.mozilla.org/en-US/kb/how-set-tab-pickup-firefox-view#w_how-do-i-remove-firefox-view-from-the-tabs-bar) to remove Firefox View from the tab bar.
+
 ***
 
 ### Block embedded social posts on webpages
