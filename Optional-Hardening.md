@@ -190,3 +190,5 @@ Fingerprinting is a high [threat model](https://thenewoil.org/en/guides/prologue
 By default, Firefox blocks [known fingerprinters](https://blog.mozilla.org/security/2020/01/07/firefox-72-fingerprinting/); and as of v.119, ETP Strict also blocks [suspected fingerprinters](https://support.mozilla.org/en-US/kb/firefox-protection-against-fingerprinting).
 
 Betterfox does not enable [additional protection](https://support.mozilla.org/en-US/kb/firefox-protection-against-fingerprinting) known as `privacy.resistFingerprinting`. You can read why [here](https://old.reddit.com/r/firefox/comments/wuqpgi/are_there_any_aboutconfig_tweaks_to_get_smooth/ile3whx/?context=3).
+
+For more information on our fingerprint protection, see [here](https://github.com/arkenfox/user.js/wiki/1.1-to-arkenfox-or-not#:~:text=Most%20of%20the%20above%20deals%20with) and [here](https://github.com/arkenfox/user.js/wiki/3.3-Overrides-%5BTo-RFP-or-Not%5D#-fingerprinting).
