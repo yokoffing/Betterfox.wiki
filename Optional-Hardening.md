@@ -30,7 +30,7 @@ If the above doesn't work after restarting, then read [here](https://support.moz
 ***
 
 ### Password, credit card, and address management
-The built-in password manager may be disabled for security.
+The built-in password manager can be disabled for greater security.
 
 * `☰` *→ Settings → Privacy & Security → Logins and Passwords → Ask to save logins and passwords for websites*
 
