@@ -84,13 +84,13 @@ user_pref("dom.security.https_only_mode_error_page_user_suggestions", true);
 ***
 
 ### Disk Cache
-Keep in mind that disabling the disk cache is only available on Firefox. It is consider a non-issue in any other browser community.
+Keep in mind that disabling the disk cache is only available on Firefox. It is consider a non-issue in any other browser.
 
-Only disable the disk cache if your machine:
-* **Uses [HDD](https://www.pcmag.com/encyclopedia/term/hard-disk).** Hard drive failure with modern SSDs is [non-existent](https://www.reddit.com/r/firefox/comments/xxj06q/comment/irfidb4/).
-* **Has 12GB+ RAM (memory).** Only using the memory and media caches may be faster, but [YMMV](https://www.urbandictionary.com/define.php?term=ymmv).
-* **100-300 Mbps** internet speed. Otherwise, it's probably faster to retrieve information from disk ([test](https://fast.com/)).
-* Ultimately, you believe disabling it helps your privacy or performance.
+Only disable the disk cache if your machine has or uses:
+* **[HDD](https://www.pcmag.com/encyclopedia/term/hard-disk).** Hard drive failure with modern SSDs is [non-existent](https://www.reddit.com/r/firefox/comments/xxj06q/comment/irfidb4/).
+* **12GB+ RAM (memory).** Only using the memory and media caches may be faster, but [YMMV](https://www.urbandictionary.com/define.php?term=ymmv).
+* **100-300+ Mbps** internet speed. Otherwise, it's probably faster to retrieve information from disk ([test](https://fast.com/)).
+* Or ultimately, you believe disabling it helps your privacy or performance.
 ```javascript
 // PREF: disable disk cache
 user_pref("browser.cache.disk.enable", false);
