@@ -10,6 +10,5 @@
       * restore some Firefox defaults; less than 10 items cover 99% of issues
    2) [Optional Hardening](https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening)
       * may cause site breakage at the expense of further hardening
-3) [ADVANCED USERS](https://github.com/yokoffing/Betterfox/wiki/Advanced-Users) (WiP)
+3) [ADVANCED USERS](https://github.com/yokoffing/Betterfox/wiki/Advanced-Users) (forthcoming)
    * git download, system-wide `user.js`, policies
-4) [RESOURCES](https://github.com/yokoffing/Betterfox/wiki/Resources) (forthcoming)
