@@ -12,6 +12,4 @@
       * may cause site breakage at the expense of further hardening
 3) [ADVANCED USERS](https://github.com/yokoffing/Betterfox/wiki/Advanced-Users) (WiP)
    * git download, system-wide `user.js`, policies
-4) [EXTENSIONS](https://github.com/yokoffing/Betterfox/wiki/Extension-Recommendations)
-   * uBlock Origin is a must, add some filters
-5) [RESOURCES](https://github.com/yokoffing/Betterfox/wiki/Resources) (forthcoming)
+4) [RESOURCES](https://github.com/yokoffing/Betterfox/wiki/Resources) (forthcoming)
