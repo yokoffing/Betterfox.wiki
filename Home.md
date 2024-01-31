@@ -13,4 +13,4 @@
 3) [ADVANCED USERS](https://github.com/yokoffing/Betterfox/wiki/Advanced-Users) (forthcoming)
    * git download, system-wide `user.js`, policies
 
-<sup>Credit: Most wiki pages are duplicated from or inspired by [arkenfox](https://github.com/arkenfox/user.js) and adapted for this repo.</sup>
+<sup>Credit: Most wiki pages are either inspired by or reproduced and adapted from the [arkenfox](https://github.com/arkenfox/user.js/wiki) project.</sup>
