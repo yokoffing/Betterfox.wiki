@@ -4,4 +4,3 @@
 ### [2 Common Overrides](https://github.com/yokoffing/Betterfox/wiki/Common-Overrides)
 ### [3 Optional Hardening](https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening)
 ### [4 Advanced Users](https://github.com/yokoffing/Betterfox/wiki/Advanced-Users)
-### [5 Resources](https://github.com/yokoffing/Betterfox/wiki/Resources)
