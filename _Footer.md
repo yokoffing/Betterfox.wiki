@@ -1,1 +1,1 @@
-Credit: This wiki is largely duplicated from [arkenfox](https://github.com/arkenfox/user.js) and adapted for this repo.
+Credit: Most wiki pages are duplicated from or inspired by [arkenfox](https://github.com/arkenfox/user.js) and adapted for this repo.
