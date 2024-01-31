@@ -1,0 +1,1 @@
+Credit: This wiki is largely duplicated from [arkenfox](https://github.com/arkenfox/user.js) and adapted for this repo.
