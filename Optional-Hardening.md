@@ -133,10 +133,6 @@ user_pref("privacy.sanitize.sanitizeOnShutdown", true);
 user_pref("privacy.clearOnShutdown.cache", true);
 user_pref("privacy.clearOnShutdown.cookies", true);
 user_pref("privacy.clearOnShutdown.offlineApps", true);
-
-// PREF: do not save extra session data such as form content,
-// scrollbar positions, and POST data after crashes or restarts
-user_pref("browser.sessionstore.privacy_level", 2);
 ```
 
 #### Option 2: Clear all browsing data on shutdown
