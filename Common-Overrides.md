@@ -21,9 +21,9 @@ To enable certain functions, `copy+paste` the appropriate prefs to the `MY OVERR
 
 ### Color Theme
 
-The Firefox window and toolbar match your OS light or dark [color theme](https://support.mozilla.org/en-US/kb/use-themes-change-look-of-firefox#w_managing-themes) by default. Betterfox ensures sub-pages and website themes also match your system theme.
+By default, Firefox follows the operating system [theme](https://support.mozilla.org/en-US/kb/use-themes-change-look-of-firefox#w_managing-themes) (Light or Dark) for buttons, menus, and windows, but not for settings pages and websites. Betterfox ensures sub-pages and websites also match your system theme.
 
-You can override this and force Firefox's settings pages and websites to always use a light or dark appearance.
+However, you can override this and force Firefox's settings pages and websites to use a Light or Dark theme.
 
 * `☰` *→ Settings → General → Language and Appearance → Website appearance*
 
