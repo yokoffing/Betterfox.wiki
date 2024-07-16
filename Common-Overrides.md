@@ -37,7 +37,7 @@ user_pref("layout.css.prefers-color-scheme.content-override", 0);
 
 ### Downloads
 
-Betterfox's default download settings balance user experience and security. However, some users prefer to customize these prefs. You can read about these prefs on [#267](https://github.com/yokoffing/Betterfox/issues/267#issuecomment-1864575868).
+Betterfox's default download settings balance user experience and security. However, some users prefer to customize these prefs. You can read about them on [#267](https://github.com/yokoffing/Betterfox/issues/267#issuecomment-1864575868).
 
 #### Ask where to save files
 
