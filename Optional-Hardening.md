@@ -84,6 +84,30 @@ user_pref("dom.security.https_only_mode_error_page_user_suggestions", true);
 
 ***
 
+### Downloads
+
+Enforce Firefox to inform you of any download attempts.
+
+#### Always ask where to save files
+
+* `☰` *→ Settings → General → Files and Applications → Downloads → Always ask you where to save files*
+
+```javascript
+// PREF: ask where to save every file
+user_pref("browser.download.useDownloadDir", false);
+```
+
+#### Ask to open or save new file types
+
+* `☰` *→ Settings → General → Files and Applications → Applications → What should Firefox do with other files?*
+
+```javascript
+// PREF: ask whether to open or save new file types
+user_pref("browser.download.always_ask_before_handling_new_types", true);
+```
+
+***
+
 ### Disk Cache
 Keep in mind that disabling the disk cache is only available on Firefox. It is consider a non-issue in any other browser.
 
@@ -209,23 +233,6 @@ user_pref("browser.eme.ui.enabled", false);
 ```
 
 You can confirm if DRM is disabled by going [here](https://bitmovin.com/demos/drm).
-
-***
-
-### Require Secure Renegotiation
-
-Block connections to servers that do not support RFC 5746, as they are potentially [vulnerable](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2009-3555) to man-in-the-middle attacks.
-
-A server without [RFC 5746](https://datatracker.ietf.org/doc/html/rfc5746) can be safe from the attack if it disables renegotiations. However, the browser cannot know that. Setting this pref to `true` is the only way to ensure no unsafe renegotiations occur between the browser and the server.
-
-> [!WARNING]
-> Some sites, like `EA.com`, will not let you login due to their weak encryption.
-
-```javascript
-// PREF: require safe SSL negotiation
-// [ERROR] SSL_ERROR_UNSAFE_NEGOTIATION
-user_pref("security.ssl.require_safe_negotiation", true);
-```
 
 ***
 
