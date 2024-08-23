@@ -205,10 +205,6 @@ user_pref("network.trr.max-fails", 5);
 user_pref("network.trr.mode", 3);
 ```
 
-#### Manage exceptions
-Add sites to the [exceptions list](https://support.mozilla.org/en-US/kb/dns-over-https#w_off). You shouldn't need this in most normal use cases.
-* `☰` *→ Settings → Privacy & Security → DNS over HTTPS → Manage Exceptions*
-
 ***
 
 ### Disable DRM
