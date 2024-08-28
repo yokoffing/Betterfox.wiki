@@ -121,7 +121,9 @@ user_pref("browser.download.always_ask_before_handling_new_types", true);
 
 #### Display installation prompt for recommended extensions
 
-Firefox will show a prompt even for [recommended extensions](https://support.mozilla.org/en-US/kb/recommended-extensions-program). When installing a recommended addon, skip showing the 3rd party site install panel.
+By default, when installing a [recommended extension](https://support.mozilla.org/en-US/kb/recommended-extensions-program), Firefox skips showing the 3rd-party site install panel. This pref forces Firefox to show the prompt.
+
+Firefox still forces user interaction with a permissions prompt regardless of this setting.
 
 ```javascript
 // PREF: show the 3rd party panel when installing recommended addons
