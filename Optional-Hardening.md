@@ -15,7 +15,7 @@
 
 Firefox [Sync](https://support.mozilla.org/en-US/kb/how-do-i-set-sync-my-computer) and Firefox [View](https://support.mozilla.org/en-US/kb/how-set-tab-pickup-firefox-view#w_what-is-firefox-view) may be disabled to minimize connections and remove unused UI.
 
-As of Firefox 127 (June 2024), users are no longer able to disable Firefox View. To remove the icon from the tab bar, follow the instructions [here](https://support.mozilla.org/en-US/kb/how-set-tab-pickup-firefox-view#w_how-do-i-remove-firefox-view-from-the-tabs-bar).
+As of Firefox 127 (June 2024), users are no longer able to disable Firefox View. To remove the icon from the tab bar, see [How do I remove Firefox View from the tabs bar?](https://support.mozilla.org/en-US/kb/how-set-tab-pickup-firefox-view#w_how-do-i-remove-firefox-view-from-the-tabs-bar).
 
 ```javascript
 // PREF: disable Firefox Sync
