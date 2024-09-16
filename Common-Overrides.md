@@ -179,6 +179,7 @@ user_pref("gfx.canvas.accelerated", true);
 ***
 
 ### Scrolling
-Firefox's default scrolling [needs improvement](https://www.reddit.com/r/firefox/comments/y3wzwk/why_is_scrolling_so_janky_on_firefox/).
+Firefox's default scrolling could be better. [Smoothfox](https://github.com/yokoffing/Betterfox/blob/main/Smoothfox.js) provides options for a better scroll experience.
 
-[Smoothfox](https://github.com/yokoffing/Betterfox/blob/main/Smoothfox.js) provides a far better scroll experience.
+> [!IMPORTANT]
+> Use only one option at a time! Reset prefs if you decide to use different option.
