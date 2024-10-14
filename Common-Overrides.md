@@ -41,7 +41,7 @@ user_pref("layout.css.prefers-color-scheme.content-override", 2);
 Firefox's text rendering on Windows is awful. This makes it better.
 
 ```javascript
-// PREF: use DirectWrite everywhere like Chrome [WINDOWS]
+// PREF: improve font rendering by using DirectWrite everywhere like Chrome [WINDOWS]
 user_pref("gfx.font_rendering.cleartype_params.rendering_mode", 5);
 user_pref("gfx.font_rendering.cleartype_params.cleartype_level", 100);
 user_pref("gfx.font_rendering.cleartype_params.force_gdi_classic_for_families", "");
