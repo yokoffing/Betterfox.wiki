@@ -50,7 +50,7 @@ In theory, sites should break less often. These changes shouldn't be an issue if
 ***
 
 ### Font improvement
-Firefox's text rendering on Windows is awful. This makes it better.
+Firefox's text rendering on Windows is awful. These settings make it better.
 
 ```javascript
 // PREF: improve font rendering by using DirectWrite everywhere like Chrome [WINDOWS]
