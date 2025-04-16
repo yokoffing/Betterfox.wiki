@@ -21,7 +21,7 @@ To enable certain functions, `copy+paste` the appropriate prefs to the `MY OVERR
 ### Standard Tracking Protection
 
 > [!IMPORTANT]
-> If a site doesn't work, temporarily [disable ETP for the site](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop#w_what-to-do-if-a-site-seems-broken). This should resolve most issues.
+> If a site doesn't work, temporarily [disable ETP](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop#w_what-to-do-if-a-site-seems-broken) for that page. This should resolve most issues.
 
 Most problems stem from Firefox running in [Strict mode](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop#w_strict-enhanced-tracking-protection). Switch back to [Standard protection](https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop#w_standard-enhanced-tracking-protection) to fix them.
 
