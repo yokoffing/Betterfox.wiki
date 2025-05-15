@@ -47,7 +47,7 @@ Copy the produced file to the Firefox installation directory. The file should be
 | Windows                   | `C:\Program Files\Mozilla Firefox\mozilla.cfg`                               |
 | macOS                     | `/Applications/Firefox.app/Contents/Resources/mozilla.cfg`                   |
 | Linux                     | `/etc/firefox/syspref.js`, for older versions: `/etc/firefox/firefox.js`     |
-| Linux (Debian)            | `/etc/firefox-esr/firefox-esr.js`                                            |
+| Linux (Debian)            | `/usr/lib/firefox/distribution` or `/etc/firefox-esr/firefox-esr.js`                      |
 | Linux (Gentoo, Archlinux) | `/usr/lib/firefox/mozilla.cfg`, might also be `/usr/lib32/` or `/usr/lib64/` |
 
 #### Additional installation steps for Windows / OS X / Gentoo / Archlinux
