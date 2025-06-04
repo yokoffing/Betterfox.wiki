@@ -1,8 +1,7 @@
 ## Contents
 
 1) THE BASICS
-   1) User.js (forthcoming)
-      * how `prefs` and `user.js` work
+   1) [How to read a user.js file](https://github.com/yokoffing/Betterfox/wiki/user.js-Syntax)
    2) [Backup](https://github.com/yokoffing/Betterfox/wiki/Backup)
       * everyone needs a backup
 2) OVERRIDES
