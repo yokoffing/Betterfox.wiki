@@ -1,4 +1,4 @@
-## Understanding `user.js` Syntax
+## Understanding `user.js` syntax
 
 Think of your `user.js` file as a list of instructions you're giving to Firefox. Each instruction tells Firefox to set a specific preference to a particular value.
 
