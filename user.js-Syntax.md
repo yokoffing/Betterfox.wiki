@@ -58,4 +58,4 @@ Sometimes you want to leave notes in your `user.js` file to explain why you made
 
 ### Betterfox defaults
 
-The Betterfox project is a curated collection of these `user_pref` settings, designed to enhance your privacy, security, and browsing experience. We've put a lot of thought into these defaults, but feel free to make it your own.
+The Betterfox project is a curated collection of these `user_pref` settings. We've put a lot of thought into these defaults, but feel free to make it your own.
