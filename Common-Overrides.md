@@ -169,7 +169,7 @@ user_pref("browser.ml.enable", true);
 // PREF: restore AI chat
 user_pref("browser.ml.chat.enabled", true);
 
-// PREF: link previews
+// PREF: restore link previews
 user_pref("browser.ml.linkPreview.enabled", true);
 ```
 
