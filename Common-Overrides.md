@@ -169,7 +169,7 @@ user_pref("browser.ml.enable", true);
 // PREF: restore AI chat
 user_pref("browser.ml.chat.enabled", true);
 
-// PREF: disable AI chatbot option in right click menu
+// PREF: AI chatbot option in right click menu
 user_pref("browser.ml.chat.menu", false);
 
 // PREF: smart tab groups
