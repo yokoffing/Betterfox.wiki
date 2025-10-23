@@ -170,10 +170,10 @@ user_pref("browser.ml.enable", true);
 user_pref("browser.ml.chat.enabled", true);
 
 // PREF: AI chatbot option in right click menu
-user_pref("browser.ml.chat.menu", false);
+user_pref("browser.ml.chat.menu", true);
 
 // PREF: smart tab groups
-user_pref("browser.tabs.groups.smart.enabled", false);
+user_pref("browser.tabs.groups.smart.enabled", true);
 
 // PREF: restore link previews
 user_pref("browser.ml.linkPreview.enabled", true);
