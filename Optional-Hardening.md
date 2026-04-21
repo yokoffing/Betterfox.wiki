@@ -256,7 +256,7 @@ The prefs below are the equivalent to running Chrome with the `--jitless` flag a
 
 However, unlike Edge and Chrome, there are no per-site exceptions. It's all or nothing.
 
-This option is the most secure of the two, but you should expect more site issues when choosing this option.
+This option is the most secure of the two, but expect site issues.
 
 ```javascript
 // PREF: disable JIT compliation
