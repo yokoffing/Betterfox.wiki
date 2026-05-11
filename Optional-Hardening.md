@@ -40,6 +40,9 @@ user_pref("signon.rememberSignons", false);
 // PREF: disable address and credit card manager
 user_pref("extensions.formautofill.addresses.enabled", false);
 user_pref("extensions.formautofill.creditCards.enabled", false);
+
+// PREF: disable passkeys
+user_pref("security.webauth.webauthn", false);
 ```
 
 ***
