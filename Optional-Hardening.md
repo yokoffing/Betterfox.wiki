@@ -246,6 +246,8 @@ You can go even further by disabling web compatibility functionality entirely, w
 user_pref("privacy.antitracking.enableWebcompat", false);
 ```
 
+***
+
 ### JavaScript Optimization
 
 > [!WARNING]
