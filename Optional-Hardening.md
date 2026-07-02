@@ -189,6 +189,10 @@ user_pref("privacy.clearOnShutdown_v2.formdata", true);
 // PREF: after crashes or restarts, do not save extra session data
 // such as form content, scrollbar positions, and POST data
 user_pref("browser.sessionstore.privacy_level", 2);
+
+// PREF: re-enable search and form history
+// This is trivial if you're sanitizing after every session.
+user_pref("browser.formfill.enable", true);
 ```
 
 #### Option 2: Clear only cookies and cache on shutdown
