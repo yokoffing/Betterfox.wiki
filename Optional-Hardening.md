@@ -255,7 +255,7 @@ You can use adblock rules to customize an allowlist and denylist with uBlock Ori
 ***
 
 ### Storage Access Heuristics
-For web compatibility reasons, Firefox will dynamically grant unpartitioned access to third-party cookies for 30 days in certain scenarios which require user interaction. For example, if you click a **Log in with SSO** button on a website (e.g., Log in with Facebook), Firefox will grant the SSO provider storage access to the website you clicked that button on for 30 days.
+For web compatibility reasons, Firefox will dynamically grant unpartitioned access to third-party cookies for 30 days in certain scenarios which require user interaction. For example, if you click a **Log in with SSO** button on a website (e.g., Log in with Facebook, Continue with Google), Firefox will grant the SSO provider storage access to the website you clicked that button on for 30 days.
 
 #### Option 1
 This option works well if you rarely use SSO logins and if Firefox grants websites access that they don't need.
