@@ -214,6 +214,10 @@ For Option 2, you can create exceptions to stay logged in to some sites between 
 ***
 
 ### Service Workers
+
+> [!WARNING]
+> Disabling service workers will breaks some sites, even outside of the functionality described below. We do not recommended disabling service workers on profiles where you do more than just casual browsing.
+
 Service workers are JavaScript files that act as proxies between your browser and a website's server. Service workers cache a page's content so return visits load a few milliseconds faster. They also allow you to browse a site offline.
 
 Service workers let sites send you [push notifications](https://support.mozilla.org/kb/push-notifications-firefox#w_how-do-i-stop-firefox-asking-me-to-allow-notifications) after you close the tab, which Betterfox [blocks](https://github.com/yokoffing/Betterfox/blob/392c62a03c0d63e323a9aae55bc9aff87454db16/Securefox.js#L1461-L1467) by default. They also keep running after you close the tab and stay in contact with the server. Reddit, for example, uses them to cache notifications and track how you interact with them. You can review your own at `about:serviceworkers`.
